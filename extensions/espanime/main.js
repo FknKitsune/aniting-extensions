@@ -1,4 +1,4 @@
-const API_BASE = "https://anthony-service-api.algienrandomxdd.workers.dev";
+const API_BASE = "";
 const LOCAL_API_BASE = "http://127.0.0.1:3000";
 
 class Provider {
