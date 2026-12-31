@@ -1,4 +1,4 @@
-// EspAnime provider for Seanime (v1.0.8)
+// EspAnime provider for Seanime (v1.0.9)
 // Resolves Byse / By-seraguci encrypted playback through the EspAnime Worker.
 // All crypto (SHA-256 PoW + ECDSA P-256 attestation) is pure JS so it runs inside Seanime's Goja VM.
 
@@ -215,6 +215,7 @@ class Provider {
         return {
             episodeServers: [
                 "Server 1 [Latino]",
+                "Server 1 [Castellano]",
                 "Server 1 [Sub]"
             ],
             supportsDub: true,
