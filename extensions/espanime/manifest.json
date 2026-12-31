@@ -1,15 +1,15 @@
 {
   "id": "espanime",
   "name": "EspAnime",
-  "version": "1.0.7",
-  "manifestURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/espanime/manifest.json",
+  "version": "1.0.8",
+  "manifestURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/espanime/manifest.json",
   "language": "javascript",
   "type": "onlinestream-provider",
   "description": "Spanish streaming",
   "author": "Aniting",
-  "icon": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/icons/icon.png",
+  "icon": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/icons/icon.png",
   "website": "https://espanime-api.espanime-api.workers.dev",
   "lang": "es",
-  "payloadURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/espanime/main.js",
+  "payloadURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/espanime/main.js",
   "providerType": "anime"
 }

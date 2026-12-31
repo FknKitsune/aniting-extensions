@@ -2,15 +2,15 @@
   {
     "id": "espanime",
     "name": "EspAnime",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "author": "Aniting",
     "description": "Spanish streaming",
     "type": "onlinestream-provider",
     "language": "javascript",
     "lang": "es",
-    "icon": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/icons/icon.png",
-    "manifestURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/espanime/manifest.json",
-    "payloadURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/espanime/main.js",
+    "icon": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/icons/icon.png",
+    "manifestURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/espanime/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/espanime/main.js",
     "website": "https://espanime-api.espanime-api.workers.dev",
     "providerType": "anime"
   },
@@ -23,9 +23,9 @@
     "type": "onlinestream-provider",
     "language": "javascript",
     "lang": "multi",
-    "icon": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/icons/icon.png",
-    "manifestURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/vidsrc-tmdb/manifest.json",
-    "payloadURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/vidsrc-tmdb/main.js",
+    "icon": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/icons/icon.png",
+    "manifestURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/vidsrc-tmdb/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/vidsrc-tmdb/main.js",
     "website": "https://github.com/anyyting-es/aniting-extensions",
     "providerType": "tmdb"
   },
@@ -80,9 +80,9 @@
     "type": "onlinestream-provider",
     "language": "typescript",
     "lang": "en",
-    "icon": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/icons/icon.png",
-    "manifestURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/anizone/manifest.json",
-    "payloadURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/anizone/main.js",
+    "icon": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/icons/icon.png",
+    "manifestURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/anizone/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/anizone/main.js",
     "website": "https://github.com/anyyting-es/aniting-extensions"
   },
   {
@@ -374,9 +374,9 @@
     "type": "onlinestream-provider",
     "language": "javascript",
     "lang": "multi",
-    "icon": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/icons/icon.png",
-    "manifestURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/torrentio/manifest.json",
-    "payloadURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/torrentio/main.js",
+    "icon": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/icons/icon.png",
+    "manifestURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/torrentio/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/torrentio/main.js",
     "website": "https://torrentio.strem.fun",
     "providerType": "tmdb"
   }

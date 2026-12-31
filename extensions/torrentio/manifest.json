@@ -2,14 +2,14 @@
   "id": "torrentio",
   "name": "Torrentio",
   "version": "1.1.2",
-  "manifestURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/torrentio/manifest.json",
+  "manifestURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/torrentio/manifest.json",
   "language": "javascript",
   "type": "onlinestream-provider",
   "description": "Movies & series torrents (TMDB) via Torrentio",
   "author": "Aniting",
-  "icon": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/icons/icon.png",
+  "icon": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/icons/icon.png",
   "website": "https://torrentio.strem.fun",
   "lang": "multi",
-  "payloadURI": "https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/extensions/torrentio/main.js",
+  "payloadURI": "https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/extensions/torrentio/main.js",
   "providerType": "tmdb"
 }

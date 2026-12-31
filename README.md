@@ -9,7 +9,7 @@ A simple marketplace of content sources — online streaming, manga and torrent 
 3. Paste this URL and save:
 
 ```
-https://raw.githubusercontent.com/anyyting-es/aniting-extensions/main/marketplace.json
+https://raw.githubusercontent.com/FknKitsune/aniting-extensions/main/marketplace.json
 ```
 
 ## Providers
